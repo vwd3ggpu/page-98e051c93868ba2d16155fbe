@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://c.jiawangrc.cn/sitemap.xml
